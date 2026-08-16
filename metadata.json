@@ -1,0 +1,6 @@
+{
+  "name": "MindSetu",
+  "description": "A judgment-free student mental health and counseling platform with anonymous peer support, verified counselor consultations, and AI support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
